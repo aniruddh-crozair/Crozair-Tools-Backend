@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}Boiling Point Calculator{% endblock %}
+
+{% block content %}
+<h2 class="text-center mb-5 fw-bold">⚗️ Boiling Point Calculator</h2>
+
+<form id="calcForm" onsubmit="return false;" class="row g-4">
+  <div class="col-md-6">
+    <label for="substance">Search Substance</label>
+    <select id="substance" class="selectpicker" data-live-search="true" data-width="100%" title="Choose substance...">
+      <option value="Ether" data-hvap="25">Ether</option>
+      <option value="Hexanes" data-hvap="25">Hexanes</option>
+      <option value="Carbon Disulfide" data-hvap="25">Carbon Disulfide</option>
+      <option value="Methylene Chloride" data-hvap="25">Methylene Chloride</option>
+      <option value="Acetone" data-hvap="30">Acetone</option>
+      <option value="Benzene" data-hvap="30">Benzene</option>
+      <option value="Chloroform" data-hvap="30">Chloroform</option>
+      <option value="Methanol" data-hvap="37">Methanol</option>
+      <option value="Ethanol" data-hvap="37">Ethanol</option>
+      <option value="Water" data-hvap="43">Water</option>
+      <option value="Butanol" data-hvap="43">Butanol</option>
+    </select>
+  </div>
+
+  <div class="col-md-6">
+    <label for="Hvap">ΔHvap (kJ/mol)</label>
+    <input type="number" step="any" id="Hvap" class="form-control" placeholder="kJ/mol" required />
+  </div>
+
+  <div class="col-md-6">
+    <label for="P1">Initial Pressure P₁ (Torr)</label>
+    <input type="number" step="any" id="P1" class="form-control" placeholder="Enter P₁" required />
+  </div>
+
+  <div class="col-md-6">
+    <label for="T1">Initial Boiling Point T₁ (°C)</label>
+    <input type="number" step="any" id="T1" class="form-control" placeholder="Enter T₁" required />
+  </div>
+
+  <div class="col-md-6">
+    <label for="P2">Final Pressure P₂ (Torr)</label>
+    <input type="number" step="any" id="P2" class="form-control" placeholder="Enter P₂ or leave blank" />
+  </div>
+
+  <div class="col-md-6">
+    <label for="T2">Final Boiling Point T₂ (°C)</label>
+    <input type="number" step="any" id="T2" class="form-control" placeholder="Enter T₂ or leave blank" />
+  </div>
+</form>
+
+<div id="resultBox" class="result-box">
+  <div class="result-title">Calculation Result</div>
+  <div id="substanceName" class="substance-name"></div>
+  <div id="resultText" class="result-value"></div>
+</div>
+{% endblock %}

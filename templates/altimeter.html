@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}Altimeter{% endblock %}
+
+{% block content %}
+<div class="altimeter-wrapper">
+  <div class="altimeter-card">
+    <h3 class="alt-title">Altimeter & Vacuum ⛰️</h3>
+
+    <div class="altimeter-body">
+      <div class="alt-row">
+        <span class="alt-label">Elevation</span>
+        <div class="alt-value">
+          <span id="elevation">Fetching...</span>
+          <select id="elevationUnit" class="alt-select" onchange="updateElevationUnit()">
+            <option value="m" selected>m</option>
+            <option value="ft">ft</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="alt-row">
+        <span class="alt-label">Vacuum</span>
+        <div class="alt-value">
+          <span id="vacuum">Fetching...</span>
+          <select id="vacuumUnit" class="alt-select" onchange="updateVacuumUnit()">
+            <option value="mbar" selected>mbar</option>
+            <option value="torr">torr</option>
+            <option value="mmHg">mmHg</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <button class="btn-refresh" onclick="getAltitude()">Refresh</button>
+  </div>
+</div>
+{% endblock %}

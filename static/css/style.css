@@ -1,0 +1,190 @@
+/* Ensure body takes full height */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg, #1c1c1c, #2c3e50);
+  color: #f1f1f1;
+}
+
+/* Main grows to push footer down */
+main {
+  flex: 1;
+}
+
+/* Hero Section */
+.hero {
+  height: 40vh;
+  background: linear-gradient(135deg, rgba(32,58,67,0.95), rgba(44,83,100,0.95));
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 56px; /* navbar height */
+}
+
+/* Tool Cards */
+.tool-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tool-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+.tool-card .card-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.tool-card .btn {
+  margin-top: 15px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #00a8ff, #4cd137);
+  border: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.tool-card .btn:hover {
+  background: linear-gradient(135deg, #4cd137, #00a8ff);
+  box-shadow: 0 0 15px rgba(0,168,255,0.6);
+}
+.form-control,
+.bootstrap-select .dropdown-toggle {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: #fff !important;
+  border-radius: 10px !important;
+}
+.form-control:focus,
+.bootstrap-select .dropdown-toggle:focus {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: #00a8ff !important;
+  box-shadow: 0 0 10px #00a8ff !important;
+  color: #fff !important;
+  outline: none;
+  }
+    .bootstrap-select .dropdown-menu {
+      background-color: #233240;
+      border-radius: 8px;
+    }
+    .bootstrap-select .dropdown-menu .inner > li > a {
+      color: #fff;
+    }
+    .bootstrap-select .dropdown-menu .inner > li > a:hover {
+      background: #00a8ff;
+      color: #0b1220;
+    }
+    label { color: #e9eef2; font-weight: 600; }
+    .result-box {
+      background: linear-gradient(135deg, rgba(32,58,67,0.95), rgba(44,83,100,0.95));
+      border-radius: 15px;
+      padding: 22px;
+      text-align: center;
+      margin-top: 30px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+      display: none;
+    }
+    .result-title { font-size: 1.3rem; font-weight: 600; color: #dfeef6; }
+    .result-value { font-size: 1.6rem; font-weight: 700; color: #ffd369; }
+    .substance-name { font-size: 1.05rem; font-weight: 700; color: #4cd137; margin-bottom: .45rem; }
+
+
+    /* Wrapper centers content */
+.altimeter-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 15px;
+}
+
+/* Card styling */
+.altimeter-card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 2rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+.alt-title {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #f1f1f1;
+}
+
+/* Rows */
+.altimeter-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.alt-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  padding-bottom: 0.8rem;
+}
+
+.alt-label {
+  font-weight: 500;
+  color: #e0e0e0;
+}
+
+.alt-value {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #ffd369;
+  font-weight: 600;
+}
+
+/* Dropdown */
+.alt-select {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: #f1f1f1;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border 0.2s ease;
+}
+
+.alt-select:focus {
+  outline: none;
+  border-color: #00a8ff;
+}
+
+/* Refresh Button */
+.btn-refresh {
+  margin-top: 1.8rem;
+  width: 100%;
+  padding: 0.7rem;
+  border: none;
+  border-radius: 8px;
+  background: #00a8ff;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.btn-refresh:hover {
+  background: #0088cc;
+}
